@@ -1,2 +1,17 @@
 Welcome to the 7376221SE148 wiki!
+
+downlode and install node js
+
+enter the first command as node -v
+
+enter second command as npm -v
+
 ![Screenshot 2023-11-26 123634](https://github.com/sinchana129/7376221SE148/assets/152054518/e35faf2f-06b6-4565-abd7-e059170f1d83)
+
+
+working on the sample test programe in nodejs and running it on the local host
+![Screenshot 2023-11-26 144523](https://github.com/sinchana129/7376221SE148/assets/152054518/d6654a9e-6218-4325-8ad9-125b7785b9bc)
+
+create a file foe a angular
+install angular packages
+![Screenshot 2023-11-26 151414](https://github.com/sinchana129/7376221SE148/assets/152054518/df08e8c2-579b-4c84-83a7-e5818f5a364f)
