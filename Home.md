@@ -15,3 +15,6 @@ working on the sample test programe in nodejs and running it on the local host
 create a file for a angular
 install angular packages
 ![Screenshot 2023-11-26 151414](https://github.com/sinchana129/7376221SE148/assets/152054518/df08e8c2-579b-4c84-83a7-e5818f5a364f)
+
+![Screenshot 2023-11-26 152822](https://github.com/sinchana129/7376221SE148/assets/152054518/efaf933b-1ac0-4dde-9358-fe2f452e9fdf)
+
