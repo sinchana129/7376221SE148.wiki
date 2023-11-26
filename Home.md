@@ -16,6 +16,12 @@ create a file for a angular
 install angular packages
 ![Screenshot 2023-11-26 151414](https://github.com/sinchana129/7376221SE148/assets/152054518/df08e8c2-579b-4c84-83a7-e5818f5a364f)
 
+
 ![Screenshot 2023-11-26 152822](https://github.com/sinchana129/7376221SE148/assets/152054518/5a720413-4023-4b0e-8cce-53080e7afca1)
 
+OPEN 7376221SE148 THEN SRC THEN APP.component.html the in line 228 change name out sude the 
+}eg chan then save the file in terminal it shows local link then clike the following link 
+
+
+![Screenshot 2023-11-26 153843](https://github.com/sinchana129/7376221SE148/assets/152054518/c4c0b046-27e8-45ef-84ac-9da75d696c4d)
 
