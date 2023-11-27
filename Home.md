@@ -46,5 +46,7 @@ OPEN 7376221SE148 THEN SRC THEN APP.component.html the in line 228 change name o
 
 ![image](https://github.com/sinchana129/7376221SE148/assets/152054518/3ab69cf6-d4f0-4eab-a714-62c7b5770f6b)
 
+![Screenshot 2023-11-27 155635](https://github.com/sinchana129/7376221SE148/assets/152054518/ed4c2fe0-f390-4d59-8112-5dace58304dc)
+
 
 
